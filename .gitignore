@@ -1,0 +1,5 @@
+# generated data (contains exported game tables — build your own with build_data.js)
+data.js
+Exports/
+*.zip
+node_modules/

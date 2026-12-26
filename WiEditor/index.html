@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wicked Island Editor</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">Wicked Island Editor <span class="sub" id="meta"></span></div>
+  <nav id="tabs"></nav>
+  <div class="actions">
+    <span id="dirty" class="dirty"></span>
+    <button id="btn-export" class="primary" data-act="export">Export Patch</button>
+    <button id="btn-reset" data-act="reset">Reset</button>
+  </div>
+</header>
+<main id="app"></main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="prompt/plan_lib.js"></script>
+<script src="prompt/prompt_ui.js"></script>
+</body>
+</html>
